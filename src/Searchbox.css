@@ -1,0 +1,42 @@
+.search-box {
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.search-box form {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.search-box .MuiTextField-root {
+    min-width: 250px;
+    flex: 1;
+    max-width: 350px;
+}
+
+.search-box .MuiButton-root {
+    background: #333;
+    padding: 10px 24px;
+    font-weight: 400;
+    text-transform: none;
+    font-size: 0.95rem;
+    border-radius: 4px;
+}
+
+.search-box .MuiButton-root:hover {
+    background: #555;
+}
+
+@media (max-width: 480px) {
+    .search-box .MuiTextField-root {
+        min-width: 100%;
+        max-width: 100%;
+    }
+    
+    .search-box .MuiButton-root {
+        width: 100%;
+    }
+}

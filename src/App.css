@@ -1,0 +1,42 @@
+.info-box {
+    text-align: center;
+    width: 100%;
+}
+
+.info-heading {
+    color: #555;
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.actual-info {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.actual-info .MuiCard-root {
+    border-radius: 4px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12) !important;
+    overflow: hidden;
+}
+
+.actual-info .MuiCardMedia-root {
+    transition: transform 0.3s ease;
+}
+
+@media (max-width: 480px) {
+    .info-heading {
+        font-size: 1.1rem;
+    }
+    
+    .actual-info .MuiCard-root {
+        width: 100% !important;
+    }
+    
+    .actual-info .MuiCardMedia-root {
+        height: 180px !important;
+    }
+}
